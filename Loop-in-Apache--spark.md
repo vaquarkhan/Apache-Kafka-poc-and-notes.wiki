@@ -18,3 +18,16 @@ bigRDD.collect().foreach(a => {
     a.foreach(e => print(e + " "))
     println()
   })
+
+
+
+
+      3
+      5 
+      3
+       5
+       4 5 6 7 8 
+      data: Array[Array[Int]] = Array(Array(1, 2, 3), Array(4, 5, 6, 7, 8))
+      rdd: org.apache.spark.rdd.RDD[Array[Int]] = ParallelCollectionRDD[0] at parallelize at command-4074328521026683:5
+      countRDD: org.apache.spark.rdd.RDD[Int] = MapPartitionsRDD[1] at map at command-4074328521026683:11
+      bigRDD: org.apache.spark.rdd.RDD[Array[Int]] = MapPartitionsRDD[2] at filter at command-4074328521026683:17
