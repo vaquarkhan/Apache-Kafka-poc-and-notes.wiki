@@ -142,3 +142,5 @@ zookeeper-shell localhost:2182 ls /
 - https://abdulhadoop.wordpress.com/2017/11/06/kafka-command-cheat-sheet/
 
 - https://martin.atlassian.net/wiki/spaces/lestermartin/pages/230916100/Kafka+Cheat+Sheet?preview=%2F230916100%2F231276546%2FKafka+Sizing.pdf
+
+- https://community.hortonworks.com/articles/80813/kafka-best-practices-1.html
