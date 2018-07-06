@@ -1,4 +1,4 @@
-http://ronnieroller.com/kafka/cheat-sheet#describe-configs-for-a-topic
+
 
 # Topics
 
@@ -131,3 +131,9 @@ Enter zookeepr shell:
 ```
 zookeeper-shell localhost:2182 ls /
 ```
+
+- http://ronnieroller.com/kafka/cheat-sheet#describe-configs-for-a-topic
+
+- https://abdulhadoop.wordpress.com/2017/11/06/kafka-command-cheat-sheet/
+
+- https://martin.atlassian.net/wiki/spaces/lestermartin/pages/230916100/Kafka+Cheat+Sheet?preview=%2F230916100%2F231276546%2FKafka+Sizing.pdf
