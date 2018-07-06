@@ -132,6 +132,11 @@ Enter zookeepr shell:
 zookeeper-shell localhost:2182 ls /
 ```
 
+--------------------------------------------------------------------------------------------
+
+
+- http://kafka.apache.org/documentation.html
+
 - http://ronnieroller.com/kafka/cheat-sheet#describe-configs-for-a-topic
 
 - https://abdulhadoop.wordpress.com/2017/11/06/kafka-command-cheat-sheet/
