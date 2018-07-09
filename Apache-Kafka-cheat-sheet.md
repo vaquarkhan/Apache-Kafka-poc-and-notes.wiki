@@ -145,7 +145,9 @@ zookeeper-shell localhost:2182 ls /
 
 - https://community.hortonworks.com/articles/80813/kafka-best-practices-1.html
 
-https://community.hortonworks.com/articles/109848/how-to-view-the-oldest-message-in-a-kafka-topic.html
+- https://community.hortonworks.com/articles/109848/how-to-view-the-oldest-message-in-a-kafka-topic.html
+
+
 --------------------------------------------------------------------------------------------
 **How to view the oldest message in a Kafka topic using console consumer script.**
 **Article**
