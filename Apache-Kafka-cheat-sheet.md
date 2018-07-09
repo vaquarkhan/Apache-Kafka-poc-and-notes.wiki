@@ -144,3 +144,33 @@ zookeeper-shell localhost:2182 ls /
 - https://martin.atlassian.net/wiki/spaces/lestermartin/pages/230916100/Kafka+Cheat+Sheet?preview=%2F230916100%2F231276546%2FKafka+Sizing.pdf
 
 - https://community.hortonworks.com/articles/80813/kafka-best-practices-1.html
+
+
+--------------------------------------------------------------------------------------------
+How to view the oldest message in a Kafka topic using console consumer script.
+**Article**
+In a non-Kerberized environment, for Kafka console consumer command displays all messages, perform the following:
+
+Note:
+Here, <broker_host> is Kafka broker hostname, <zk_host> is zookeeper hostname and Kafka port will be 6667:
+
+Using Old consumer API (prior to HDP 2.5.x), run the following:
+
+      bin/kafka-console-consumer.sh --zookeeper <zk_host>:2181 --topic test --from-beginning
+
+Using New consumer API ( From HDP 2.5.x onwards), run the following:
+
+     bin/kafka-console-consumer.sh --bootstrap-server <broker_host>:6667 --topic test --from-beginnin
+
+To view a specific number of message in a Kafka topic, use the --max-messages option. To view the oldest message, run the console consumer with --from-beginning and --max-messages 1:
+
+Using Old consumer API ( Prior to HDP 2.5.x):
+
+
+      bin/kafka-console-consumer.sh --zookeeper <zk_host>:2181 --topic test --from-beginning 
+     --max-messages 1
+
+Using New consumer API ( From HDP 2.5.x onwards):
+
+      bin/kafka-console-consumer.sh --bootstrap-server <broker_host>:6667 --topic test --from-beginning 
+      --max-messages 
