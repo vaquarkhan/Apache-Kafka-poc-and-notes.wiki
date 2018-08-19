@@ -1,0 +1,1 @@
+https://myview.rahulnivi.net/build-deploy-angular-app-azure-via-kuduscriptgithub/
