@@ -29,6 +29,7 @@ Possibility of too many small partition creations - too many directories.
 Effective for low volume data for a given partition. But some queries like group by on high volume of data still take long time to execute. e.g. Grouping of population of China will take long time compared to grouping of population in Vatican city. Partition is not solving responsiveness problem in case of data skewing towards a particular partition value.
 Hive Bucketing:
 
+### Hive Bucketing
 Bucketing decomposes data into more manageable or equal parts.
 
 With partitioning, there is a possibility that you can create multiple small partitions based on column values. If you go for bucketing, you are restricting number of buckets to store the data. This number is defined during table creation scripts.
