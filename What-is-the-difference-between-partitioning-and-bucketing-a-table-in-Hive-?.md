@@ -43,7 +43,7 @@ With partitioning, there is a possibility that you can create multiple small par
 
 You can define number of buckets during table creation but loading of equal volume of data has to be done manually by programmers.
 
-
+- https://www.e-learn.cn/en/node/386510
 - http://www.geoinsyssoft.com/hive-partition-bucketing/
 - https://community.hortonworks.com/questions/23103/hive-deciding-the-number-of-buckets.html
 - http://www.slideshare.net/BenjaminLeonhardi/hive-loading-data
