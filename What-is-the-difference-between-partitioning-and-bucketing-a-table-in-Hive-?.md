@@ -48,5 +48,6 @@ You can define number of buckets during table creation but loading of equal volu
 - https://community.hortonworks.com/questions/23103/hive-deciding-the-number-of-buckets.html
 - http://www.slideshare.net/BenjaminLeonhardi/hive-loading-data
 - https://dzone.com/articles/how-to-improve-hive-query-performance-with-hadoop
-
+- https://data-flair.training/blogs/apache-hive-partitions/
+- https://www.stackchief.com/tutorials/Hive%20Partitioning
 
