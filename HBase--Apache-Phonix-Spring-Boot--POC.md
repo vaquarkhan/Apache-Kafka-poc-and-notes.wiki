@@ -2,7 +2,7 @@
 * https://phoenix.apache.org/language/datatypes.html#timestamp_type
 * https://phoenix.apache.org/secondary_indexing.html
 * https://phoenix.apache.org/tuning_guide.html
-
+* https://dzone.com/articles/hbase-phoenix-and-java-part-1
 
 REFERENCES
 
